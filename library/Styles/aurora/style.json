@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "aurora",
+    "title": "Aurora Glass",
+    "tab": "AURORA",
+    "background": "06101e",
+    "card": "1c3450",
+    "name": "b8f0ff",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "70ffc0",
+    "font": "Titillium Web",
+    "knobSide": "L",
+    "fader": "H"
+}

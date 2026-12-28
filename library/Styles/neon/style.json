@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "neon",
+    "title": "Neon Tube",
+    "tab": "NEON",
+    "background": "05060a",
+    "card": "05060c",
+    "name": "c9f7ff",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "00f0ff",
+    "font": "Titillium Web",
+    "knobSide": "L",
+    "fader": "H"
+}

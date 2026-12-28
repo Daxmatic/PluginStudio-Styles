@@ -1,0 +1,97 @@
+{
+  "kit": "mpc-red",
+  "qlinkGroups": "rows",
+  "style": {
+    "background": "ff1e1d1e",
+    "accent": "ffd31145",
+    "text": "ffffffff",
+    "muted": "ff9a9a9e"
+  },
+  "pages": [
+    { "name": "FILTER",
+      "controls": [
+        { "param": "Cutoff",       "widget": "knob" },
+        { "param": "Reso",    "widget": "knob" },
+        { "param": "Mode",  "widget": "knob", "overlay": "menu" },
+        { "param": "Drive",        "widget": "knob" },
+
+        { "param": "KeyTrk",    "widget": "knob" },
+        { "param": "Env Amt",   "widget": "knob", "polarity": "bipolar" },
+        { "param": "Vel>Filt",   "widget": "knob" },
+        { "param": "Filt On",    "widget": "switch" },
+
+        { "param": "F Attack",  "widget": "fader" },
+        { "param": "F Decay",   "widget": "fader" },
+        { "param": "F Sustain", "widget": "fader" },
+        { "param": "F Release", "widget": "fader" }
+      ] },
+    { "name": "OSC",
+      "controls": [
+        { "param": "Osc1 Wave",    "widget": "switch" },
+        { "param": "Osc1 Oct",  "widget": "knob", "polarity": "bipolar" },
+        { "param": "Osc1 Lvl",   "widget": "fader" },
+        { "param": "PW",  "widget": "knob" },
+
+        { "param": "Osc2 Wave",    "widget": "switch" },
+        { "param": "Osc2 Oct",  "widget": "knob", "polarity": "bipolar" },
+        { "param": "Osc2 Lvl",   "widget": "fader" },
+        { "param": "Detune",  "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Semi",    "widget": "knob", "polarity": "bipolar" },
+        { "param": "Sub Lvl",    "widget": "fader" },
+        { "param": "Noise",  "widget": "fader" },
+        { "param": "Glide",        "widget": "knob" },
+
+        { "param": "Sync",    "widget": "switch" },
+        { "param": "Bend",   "widget": "knob" },
+        { "param": "Tune",  "widget": "knob", "polarity": "bipolar" },
+        { "widget": "text", "text": "PITCH" }
+      ] },
+    { "name": "AMP",
+      "controls": [
+        { "param": "A Attack",   "widget": "fader" },
+        { "param": "A Decay",    "widget": "fader" },
+        { "param": "A Sustain",  "widget": "fader" },
+        { "param": "A Release",  "widget": "fader" },
+
+        { "param": "Volume",       "widget": "fader" },
+        { "param": "Pan",          "widget": "knob", "polarity": "bipolar" },
+        { "param": "Velocity",     "widget": "knob" },
+        { "param": "Voices",   "widget": "switch" }
+      ] },
+    { "name": "LFO",
+      "controls": [
+        { "param": "LFO Wave",    "widget": "knob", "overlay": "menu" },
+        { "param": "LFO Sync",     "widget": "switch" },
+        { "param": "LFO Rate",     "widget": "knob", "visibleWhen": { "param": "LFO Sync", "choice": "Off" } },
+        { "param": "LFO Div",      "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "LFO Sync", "choice": "On" } },
+
+        { "param": "LFO>Pit",    "widget": "knob" },
+        { "param": "LFO>Filt",   "widget": "knob", "polarity": "bipolar" },
+        { "param": "LFO>Amp",      "widget": "knob" },
+        { "param": "LFO>Pan",      "widget": "knob", "polarity": "bipolar" },
+
+        { "param": "Wheel Vib",    "widget": "knob" },
+        { "param": "Wheel>Flt", "widget": "knob" },
+        { "param": "Press>Flt", "widget": "knob" },
+        { "widget": "text", "text": "MIDI" }
+      ] },
+    { "name": "FX",
+      "controls": [
+        { "param": "Dly Sync",     "widget": "switch" },
+        { "param": "Dly Time",     "widget": "knob", "visibleWhen": { "param": "Dly Sync", "choice": "Off" } },
+        { "param": "Dly Div",      "widget": "knob", "overlay": "menu", "visibleWhen": { "param": "Dly Sync", "choice": "On" } },
+        { "param": "Dly Fbk", "widget": "knob" },
+
+        { "param": "Dly Mix",      "widget": "fader" },
+        { "param": "Dly Tone",     "widget": "knob" },
+        { "param": "Ping",    "widget": "switch" },
+        { "widget": "text", "text": "DELAY" },
+
+        { "param": "Dist Type",    "widget": "knob", "overlay": "menu" },
+        { "param": "Dist Amt",  "widget": "knob" },
+        { "param": "Dist Mix",     "widget": "fader" },
+        { "widget": "text", "text": "DIST" }
+      ] }
+  ]
+}

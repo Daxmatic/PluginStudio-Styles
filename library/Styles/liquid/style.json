@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "liquid",
+    "title": "Liquid Gloss",
+    "tab": "LIQUID",
+    "background": "1c0840",
+    "card": "2e105c",
+    "name": "ffd0f0",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "ffb0e0",
+    "font": "Titillium Web",
+    "knobSide": "R",
+    "fader": "H"
+}

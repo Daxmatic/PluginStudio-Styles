@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "crt",
+    "title": "Phosphor CRT",
+    "tab": "CRT",
+    "background": "020a04",
+    "card": "031209",
+    "name": "7dffa0",
+    "value": "d6ffe0",
+    "heading": "d6ffe0",
+    "focus": "6cff8f",
+    "font": "Roboto",
+    "knobSide": "L",
+    "fader": "H"
+}

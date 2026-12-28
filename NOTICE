@@ -1,0 +1,22 @@
+Plugin Studio Styles (AllUIStuff)
+Copyright 2026 Daxmatic
+
+This repository uses two licences:
+
+- Artwork: the styles and every picture in this repository (library/Styles,
+  skins/, browser_images/ and docs/screenshots/) are licensed under the
+  Creative Commons Attribution 4.0 International licence (CC BY 4.0, see
+  LICENSE-ARTWORK). You may use, change and share them, also commercially, as
+  long as you credit "Plugin Studio Styles by Daxmatic" and link to the licence.
+
+- Code: the tools (tools/), the plugin source (src/) and the JSON files are
+  licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This is an independent project. It is not affiliated with, endorsed by, or
+sponsored by inMusic Brands, Inc. or Akai Professional. "Akai", "Akai
+Professional" and "MPC" are trademarks of inMusic Brands, Inc. They are used
+here only to describe compatibility. "Minimoog", "Fender" and "TR-808" are
+trademarks of their owners and are named only to describe a visual style.
+
+The MPC plugin builder SDK (and the fonts it ships) is a separate product under
+its own licence. It is not included in this repository.

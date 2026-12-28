@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "rainbow-light",
+    "title": "Rainbow Light",
+    "tab": "RAINLT",
+    "background": "f7f2ea",
+    "card": "ffffff",
+    "name": "4a4565",
+    "value": "1c1830",
+    "heading": "1c1830",
+    "focus": "1c1830",
+    "font": "Titillium Web",
+    "knobSide": "R",
+    "fader": "H"
+}

@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "circuit",
+    "title": "Circuit Board",
+    "tab": "CIRCUIT",
+    "background": "04100d",
+    "card": "071c16",
+    "name": "8cffdc",
+    "value": "ffffff",
+    "heading": "8cffdc",
+    "focus": "00e6ff",
+    "font": "Roboto",
+    "knobSide": "L",
+    "fader": "H"
+}

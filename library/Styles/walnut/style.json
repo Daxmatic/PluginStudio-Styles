@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "walnut",
+    "title": "Walnut Mono Synth",
+    "tab": "WALNUT",
+    "background": "703e1e",
+    "card": "1c1a1a",
+    "name": "ece2c4",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "ff8c1e",
+    "font": "Roboto",
+    "knobSide": "L",
+    "fader": "V"
+}

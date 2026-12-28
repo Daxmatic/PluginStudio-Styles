@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "synthwave",
+    "title": "Synthwave Sunset",
+    "tab": "SYNTH",
+    "background": "1a0a3d",
+    "card": "321466",
+    "name": "ffc9e9",
+    "value": "ffffff",
+    "heading": "ffe27a",
+    "focus": "ffe27a",
+    "font": "Titillium Web",
+    "knobSide": "R",
+    "fader": "H"
+}

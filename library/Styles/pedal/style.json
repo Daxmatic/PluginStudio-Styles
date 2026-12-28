@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "pedal",
+    "title": "Stompbox Enamel",
+    "tab": "PEDAL",
+    "background": "167f42",
+    "card": "0e1410",
+    "name": "e1f0e6",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "ffffff",
+    "font": "Roboto",
+    "knobSide": "L",
+    "fader": "H"
+}

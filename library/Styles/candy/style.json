@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "candy",
+    "title": "Candy Pop",
+    "tab": "CANDY",
+    "background": "2b1b75",
+    "card": "ffd93d",
+    "name": "111111",
+    "value": "111111",
+    "heading": "ffffff",
+    "focus": "ffffff",
+    "font": "Titillium Web",
+    "knobSide": "L",
+    "fader": "V"
+}

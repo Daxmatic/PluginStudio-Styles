@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "blueprint",
+    "title": "Blueprint",
+    "tab": "BLUEPRNT",
+    "background": "0b3a7a",
+    "card": "0e4288",
+    "name": "b9e6ff",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "ffffff",
+    "font": "Roboto",
+    "knobSide": "L",
+    "fader": "V"
+}

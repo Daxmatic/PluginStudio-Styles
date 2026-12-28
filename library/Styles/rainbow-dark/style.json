@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "rainbow-dark",
+    "title": "Rainbow Dark",
+    "tab": "RAINDRK",
+    "background": "0d0b16",
+    "card": "1c1930",
+    "name": "d9d4f5",
+    "value": "ffffff",
+    "heading": "ffffff",
+    "focus": "ffffff",
+    "font": "Titillium Web",
+    "knobSide": "L",
+    "fader": "H"
+}

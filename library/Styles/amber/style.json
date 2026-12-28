@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "id": "amber",
+    "title": "Analog Amber",
+    "tab": "AMBER",
+    "background": "15110d",
+    "card": "2a241e",
+    "name": "f0cf91",
+    "value": "ffe3a8",
+    "heading": "ffe3a8",
+    "focus": "ffb028",
+    "font": "Titillium Web",
+    "knobSide": "R",
+    "fader": "V"
+}

@@ -1,0 +1,23 @@
+build/
+dist/
+
+# macOS
+.DS_Store
+._*
+
+# Generated component exports (rebuild with tools/export_library.py)
+library/Components/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and signing material: never commit these
+.env
+.env.*
+*.p8
+*.p12
+*.pem
+*.key
