@@ -4,6 +4,8 @@ Sixteen complete control styles for Akai MPC plugin skins, made for [Plugin Stud
 
 ![All sixteen styles side by side](docs/screenshots/all-styles.png)
 
+> Plugin Studio 1.3 and later also has six **Flat** styles (Navy, Graphite, Ember, Moss, Plum, Paper) built in. The app makes them itself, so they are not in this pack and need no download.
+
 ## The styles on real pages
 
 These are pages of the AllUIStuff reference plugin below, rendered with the SDK's preview tool.
